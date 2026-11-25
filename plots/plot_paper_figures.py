@@ -183,8 +183,8 @@ x = np.arange(len(groups))
 w = 0.26
 
 bars = [
-    (x - w - 0.01, ours, BEFORE, "handwritten, reader NOC 1 / writer NOC 0"),
-    (x, tt_noc, AFTER, "handwritten, reader NOC 0 / writer NOC 1"),
+    (x - w - 0.01, ours, BEFORE, "handwritten, reads on NoC 1 / writes on NoC 0"),
+    (x, tt_noc, AFTER, "handwritten, reads on NoC 0 / writes on NoC 1"),
     (x + w + 0.01, ttnn_vals, TTNN, "TTNN (exp / add)"),
 ]
 for xs, vals, color, label in bars:

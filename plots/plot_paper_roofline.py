@@ -9,8 +9,6 @@ Usage:
 Reads peak_bandwidth.csv and (optional) ttnn_ops.csv from results_dir, and
 peak_flops_block_matrix*.csv from matmul_dir (median over runs).
 The compute roofs use the best matmul_block shape per format and fidelity.
-If dram_add_dir is given, the DRAM slope uses the best copy variant from its dram_add_*.csv
-(mean over runs), if that is higher than peak_bandwidth.csv.
 """
 
 import csv
@@ -72,15 +70,14 @@ def matrix_rows(folder):
 bw_rows = read_csv(RESULTS / "peak_bandwidth.csv")
 dram_gbs = max(float(r["bw_gbs"]) for r in bw_rows)
 
-# best copy variant of dram_add (1 read + 1 write, same workload as peak_bandwidth)
+# best variant of dram_add
 if DRAM_ADD:
     runs = {}
     for path in DRAM_ADD.glob("dram_add_*.csv"):
         for r in read_csv(path):
-            if r["variant"].startswith("copy"):
-                runs.setdefault(r["variant"], []).append(float(r["bw_gbs"]))
+            runs.setdefault(r["variant"], []).append(float(r["bw_gbs"]))
     if runs:
-        dram_gbs = max(dram_gbs, max(sum(v) / len(v) for v in runs.values()))
+        dram_gbs = max(dram_gbs, max(float(np.median(v)) for v in runs.values()))
 
 # best matmul_block shape per (format, fidelity)
 best = {}
