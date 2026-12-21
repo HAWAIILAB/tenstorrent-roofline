@@ -35,6 +35,7 @@ TEXT_WIDTH_IN = 7.16
 # 2*32^3 FLOP per tile product, 16/32/64 cycles, 56 cores, 1 GHz
 CYCLES = {"LoFi": 16, "HiFi2": 32, "HiFi4": 64}
 PEAK = {f: 56 * 2 * 32**3 / c / 1e3 for f, c in CYCLES.items()}  # TFLOPS
+SUSTAINED_MHZ = 703
 
 # BF16 drawn widest so BF8 stays visible on top of it where overlap
 STYLE = {
@@ -127,6 +128,13 @@ for ax, fid in zip(axes, CYCLES):
         ax.plot(
             ai, np.minimum(meas_slope, t), color=color, lw=lw, label=f"{fmt} ({t:.1f})"
         )
+
+    # BF16 HiFi4 peak at its sustained clock: best block shape (4x2), median AICLK
+    # over the 10 runs of results_2026-11-14_random10 (range 700-705 MHz)
+    if fid == "HiFi4":
+        t = peak * SUSTAINED_MHZ / 1000
+        ax.plot(ai, np.minimum(theo_slope, t), color=STYLE["BF16"][0], lw=0.9, ls=":",
+                label=f"BF16 peak at {SUSTAINED_MHZ} MHz ({t:.1f})")
 
     # TTNN operators, matmuls run at LoFi
     for r in ttnn:
