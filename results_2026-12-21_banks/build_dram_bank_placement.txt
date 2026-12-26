@@ -1,0 +1,2 @@
+[1/2] Building CXX object CMakeFiles/dram_bank_placement.dir/benchmarks/dram_bank_placement/dram_bank_placement.cpp.o
+[2/2] Linking CXX executable dram_bank_placement

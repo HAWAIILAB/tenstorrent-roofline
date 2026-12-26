@@ -1,0 +1,110 @@
+1794615922.238656971 2026-11-14 01:25:22.236 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+1794615922.246119540 2026-11-14 01:25:22.238 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+1794615922.247661766 2026-11-14 01:25:22.239 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.249078803 2026-11-14 01:25:22.240 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+1794615922.250559457 2026-11-14 01:25:22.240 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+1794615922.256269530 2026-11-14 01:25:22.241 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.257739247 2026-11-14 01:25:22.242 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.259589017 2026-11-14 01:25:22.243 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.301036803 2026-11-14 01:25:22.296 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+1794615922.308912455 2026-11-14 01:25:22.307 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:225)
+1794615922.311202514 2026-11-14 01:25:22.308 | info     |             UMD | Cluster constructor started. (cluster.cpp:320)
+1794615922.314044700 2026-11-14 01:25:22.309 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+1794615922.315477463 2026-11-14 01:25:22.309 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+1794615922.323855100 2026-11-14 01:25:22.311 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.326971846 2026-11-14 01:25:22.312 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+1794615922.329650905 2026-11-14 01:25:22.312 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+1794615922.331849146 2026-11-14 01:25:22.312 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.337671052 2026-11-14 01:25:22.314 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.340250479 2026-11-14 01:25:22.315 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615922.366675111 2026-11-14 01:25:22.365 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+1794615923.780610503 2026-11-14 01:25:23.779 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1, 2, 3}/[0, 1, 2, 3] and remote chip ids {4, 5, 6, 7} (cluster.cpp:164)
+1794615923.783359712 2026-11-14 01:25:23.779 | info     |             UMD | IOMMU: enabled (cluster.cpp:138)
+1794615923.784475500 2026-11-14 01:25:23.779 | info     |             UMD | KMD version: 2.7.0 (cluster.cpp:141)
+1794615923.785604590 2026-11-14 01:25:23.779 | info     |             UMD | Cluster constructor completed. (cluster.cpp:412)
+1794615923.799387395 2026-11-14 01:25:23.793 | info     |             UMD | Starting devices in cluster (cluster.cpp:1102)
+1794615923.813988246 2026-11-14 01:25:23.812 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1110)
+1794615923.822282875 2026-11-14 01:25:23.819 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:352)
+1794615923.823400961 2026-11-14 01:25:23.819 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:414)
+1794615923.824484477 2026-11-14 01:25:23.819 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+1794615923.825540730 2026-11-14 01:25:23.819 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+1794615923.829256204 2026-11-14 01:25:23.820 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615923.830292362 2026-11-14 01:25:23.820 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+1794615923.831452387 2026-11-14 01:25:23.820 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+1794615923.835199076 2026-11-14 01:25:23.820 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615923.836497550 2026-11-14 01:25:23.826 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615923.837711845 2026-11-14 01:25:23.827 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+1794615923.866075944 2026-11-14 01:25:23.862 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+1794615923.945196969 2026-11-14 01:25:23.943 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.950816140 2026-11-14 01:25:23.946 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.952635782 2026-11-14 01:25:23.945 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.953769486 2026-11-14 01:25:23.947 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.954842030 2026-11-14 01:25:23.948 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.955868028 2026-11-14 01:25:23.949 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.956864375 2026-11-14 01:25:23.950 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615923.957865002 2026-11-14 01:25:23.951 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+1794615924.089224490 2026-11-14 01:25:24.087 | warning  |           Metal | Opening subset of mmio devices slows down UMD read/write to remote chips. If opening more devices, consider using CreateDevices API. (device_manager.cpp:261)
+1794615924.208340073 2026-11-14 01:25:24.207 | info     |           Metal | ShmResourceTracker: removed orphaned shm '/tt_device_10226962870_memory' (shm_resource_tracker.cpp:282)
+1794615924.804239921 2026-11-14 01:25:24.803 | info     |           Metal | [Real-time profiler] Device 0 sync complete: 100 samples, frequency=0.985495 GHz, device_time_at_sync=15434195835174 cycles (realtime_profiler_manager.cpp:1110)
+1794615924.821218625 === Peak FLOPS Benchmark — matmul_block vs matmul_tiles ===
+1794615924.822100007 Cores:      56 (8x7)
+1794615924.823084806 Inner loop: 10000 repeats per outer iteration
+1794615924.824115951 Outer iters:10
+1794615924.825087952 
+1794615924.825888020 === Kernel x Format x Fidelity (Mt=Kt=16, Nt=8) ===
+1794615924.826911876 Kernel      Format  Fid     TFLOPS      Efficiency  ns/tile-mm    Time/iter
+1794615924.827856911 --------------------------------------------------------------------------------
+1794615931.241027696 tiles       BF4     LoFi    129.90      57.99       28.25         578.61 ms
+1794615937.698928946 block_1x1   BF4     LoFi    128.58      57.40       28.54         584.54 ms
+1794615943.326985132 block_1x8   BF4     LoFi    148.33      66.22       24.74         506.73 ms
+1794615948.831875781 block_2x4   BF4     LoFi    151.36      67.57       24.25         496.58 ms
+1794615954.340204408 block_4x2   BF4     LoFi    151.37      67.57       24.25         496.56 ms
+1794615964.969882506 tiles       BF4     HiFi2   78.07       69.71       47.01         962.71 ms
+1794615975.680803571 block_1x1   BF4     HiFi2   77.49       69.19       47.36         969.94 ms
+1794615985.958565026 block_1x8   BF4     HiFi2   80.76       72.10       45.44         930.71 ms
+1794615996.125164733 block_2x4   BF4     HiFi2   81.74       72.98       44.90         919.56 ms
+1794616006.287041181 block_4x2   BF4     HiFi2   81.74       72.98       44.90         919.58 ms
+1794616026.029895261 tiles       BF4     HiFi4   41.97       74.95       87.45         1790.88 ms
+1794616045.811630053 block_1x1   BF4     HiFi4   41.89       74.80       87.61         1794.33 ms
+1794616065.185431986 block_1x8   BF4     HiFi4   42.80       76.43       85.75         1756.15 ms
+1794616084.417146867 block_2x4   BF4     HiFi4   43.11       76.98       85.13         1743.43 ms
+1794616105.127195818 block_4x2   BF4     HiFi4   43.24       77.21       84.88         1738.39 ms
+1794616114.639200503 tiles       BF8     LoFi    87.37       39.00       42.01         860.31 ms
+1794616124.111272416 block_1x1   BF8     LoFi    87.69       39.15       41.85         857.10 ms
+1794616132.252598329 block_1x8   BF8     LoFi    102.12      45.59       35.94         736.04 ms
+1794616139.796411168 block_2x4   BF8     LoFi    110.41      49.29       33.24         680.74 ms
+1794616147.268155574 block_4x2   BF8     LoFi    111.46      49.76       32.93         674.36 ms
+1794616161.372096002 tiles       BF8     HiFi2   58.80       52.50       62.42         1278.30 ms
+1794616175.495598390 block_1x1   BF8     HiFi2   58.71       52.42       62.52         1280.31 ms
+1794616188.770787908 block_1x8   BF8     HiFi2   62.48       55.79       58.74         1202.91 ms
+1794616201.594557766 block_2x4   BF8     HiFi2   64.69       57.76       56.73         1161.82 ms
+1794616214.337482603 block_4x2   BF8     HiFi2   65.17       58.19       56.31         1153.33 ms
+1794616237.872483615 tiles       BF8     HiFi4   35.19       62.84       104.29        2135.91 ms
+1794616261.473349652 block_1x1   BF8     HiFi4   35.10       62.67       104.57        2141.53 ms
+1794616284.172953410 block_1x8   BF8     HiFi4   36.49       65.16       100.58        2059.80 ms
+1794616306.431724216 block_2x4   BF8     HiFi4   37.23       66.48       98.57         2018.80 ms
+1794616328.613033295 block_4x2   BF8     HiFi4   37.35       66.69       98.27         2012.63 ms
+1794616345.307081223 tiles       BF16    LoFi    53.53       23.90       68.56         1404.08 ms
+1794616360.843699279 block_1x1   BF16    LoFi    53.44       23.86       68.67         1406.37 ms
+1794616371.411303589 block_1x8   BF16    LoFi    78.62       35.10       46.68         956.03 ms
+1794616379.471574844 block_2x4   BF16    LoFi    103.17      46.06       35.57         728.50 ms
+1794616387.664693904 block_4x2   BF16    LoFi    101.54      45.33       36.14         740.24 ms
+1794616405.123367442 tiles       BF16    HiFi2   47.50       42.41       77.27         1582.43 ms
+1794616422.613873569 block_1x1   BF16    HiFi2   47.41       42.33       77.41         1585.33 ms
+1794616436.517362406 block_1x8   BF16    HiFi2   59.71       53.31       61.46         1258.79 ms
+1794616449.565115498 block_2x4   BF16    HiFi2   63.64       56.82       57.67         1181.10 ms
+1794616462.497436141 block_4x2   BF16    HiFi2   64.15       57.28       57.21         1171.63 ms
+1794616486.650506388 tiles       BF16    HiFi4   34.31       61.27       106.96        2190.64 ms
+1794616510.852519241 block_1x1   BF16    HiFi4   34.24       61.15       107.17        2194.93 ms
+1794616533.621871159 block_1x8   BF16    HiFi4   36.38       64.97       100.88        2065.99 ms
+1794616555.762740858 block_2x4   BF16    HiFi4   37.43       66.83       98.06         2008.23 ms
+1794616577.841194520 block_4x2   BF16    HiFi4   37.57       67.08       97.69         2000.74 ms
+1794616577.841958468 
+1794616577.842813959 Matrix CSV written to /csghome/sc323/tt-analysis/results_2026-11-14_random10/peak_flops_block_matrix_1.csv
+1794616577.967002053 2026-11-14 01:36:17.965 | info     |    BuildKernels | JIT cache stats: 149/149 hits (100.0%) [149 cached, 84 build-once dedup, 0 merged artifacts, 0 merged genfiles] (build_cache_telemetry.cpp:207)
+1794616577.967988838 2026-11-14 01:36:17.965 | info     |    BuildKernels | JIT telemetry: 3 registered TelemetryTokens (build_cache_telemetry.cpp:230)
+1794616577.981821712 2026-11-14 01:36:17.980 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:499)
+1794616577.982725065 2026-11-14 01:36:17.980 | info     |             UMD | Closing devices in cluster (cluster.cpp:1115)
+1794616578.012162178 2026-11-14 01:36:18.010 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1124)
+1794616578.013258846 2026-11-14 01:36:18.011 | info     |             UMD | Cluster destructor started. (cluster.cpp:553)
+1794616578.014710222 2026-11-14 01:36:18.011 | info     |             UMD | Cluster destructor completed. (cluster.cpp:556)

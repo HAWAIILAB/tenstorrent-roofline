@@ -1,0 +1,7 @@
+bank_set,noc,num_banks,bw_gbs,peak_gbs,efficiency_pct
+all,default,12,103.349,288,35.885
+all,tt_noc,12,197.93,288,68.7257
+one_column,default,8,69.6858,192,36.2947
+one_column,tt_noc,8,139.475,192,72.6433
+two_columns,default,8,110.897,192,57.759
+two_columns,tt_noc,8,139.324,192,72.5645

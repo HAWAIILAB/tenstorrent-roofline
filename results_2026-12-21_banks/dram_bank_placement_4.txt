@@ -1,0 +1,76 @@
+2026-12-21 18:41:30.967 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-12-21 18:41:30.967 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-12-21 18:41:30.967 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:30.968 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-12-21 18:41:30.968 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-12-21 18:41:30.968 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:30.970 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:30.971 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:30.994 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-12-21 18:41:31.002 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:225)
+2026-12-21 18:41:31.002 | info     |             UMD | Cluster constructor started. (cluster.cpp:320)
+2026-12-21 18:41:31.002 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-12-21 18:41:31.002 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-12-21 18:41:31.003 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.003 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-12-21 18:41:31.003 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-12-21 18:41:31.004 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.005 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.006 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.029 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-12-21 18:41:31.950 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1, 2, 3}/[0, 1, 2, 3] and remote chip ids {4, 5, 6, 7} (cluster.cpp:164)
+2026-12-21 18:41:31.951 | info     |             UMD | IOMMU: enabled (cluster.cpp:138)
+2026-12-21 18:41:31.951 | info     |             UMD | KMD version: 2.7.0 (cluster.cpp:141)
+2026-12-21 18:41:31.951 | info     |             UMD | Cluster constructor completed. (cluster.cpp:412)
+2026-12-21 18:41:31.958 | info     |             UMD | Starting devices in cluster (cluster.cpp:1102)
+2026-12-21 18:41:31.975 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1110)
+2026-12-21 18:41:31.979 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:352)
+2026-12-21 18:41:31.979 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:414)
+2026-12-21 18:41:31.980 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-12-21 18:41:31.980 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-12-21 18:41:31.980 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.981 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-12-21 18:41:31.981 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-12-21 18:41:31.981 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.983 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:31.983 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-12-21 18:41:32.000 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-12-21 18:41:32.059 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.059 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.060 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.060 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.061 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.061 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.061 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.062 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-12-21 18:41:32.162 | warning  |           Metal | Opening subset of mmio devices slows down UMD read/write to remote chips. If opening more devices, consider using CreateDevices API. (device_manager.cpp:261)
+2026-12-21 18:41:32.236 | info     |           Metal | ShmResourceTracker: removed orphaned shm '/tt_device_10226962870_memory' (shm_resource_tracker.cpp:282)
+2026-12-21 18:41:32.829 | info     |           Metal | [Real-time profiler] Device 0 sync complete: 100 samples, frequency=0.985495 GHz, device_time_at_sync=173028662698333 cycles (realtime_profiler_manager.cpp:1110)
+DRAM banks: 12
+  bank 0 -> NoC core 0-11
+  bank 1 -> NoC core 0-1
+  bank 2 -> NoC core 0-5
+  bank 3 -> NoC core 0-7
+  bank 4 -> NoC core 5-1
+  bank 5 -> NoC core 5-11
+  bank 6 -> NoC core 5-2
+  bank 7 -> NoC core 5-9
+  bank 8 -> NoC core 5-8
+  bank 9 -> NoC core 5-3
+  bank 10 -> NoC core 5-5
+  bank 11 -> NoC core 5-7
+
+Bank set      NoC       BW (GB/s)   of set peak
+all           default   103.38      35.89 %
+all           tt_noc    197.90      68.71 %
+one_column    default   69.69       36.30 %
+one_column    tt_noc    139.45      72.63 %
+two_columns   default   110.83      57.72 %
+two_columns   tt_noc    139.44      72.62 %
+2026-12-21 18:41:34.509 | info     |    BuildKernels | JIT cache stats: 19/19 hits (100.0%) [19 cached, 9 build-once dedup, 0 merged artifacts, 0 merged genfiles] (build_cache_telemetry.cpp:207)
+2026-12-21 18:41:34.509 | info     |    BuildKernels | JIT telemetry: 3 registered TelemetryTokens (build_cache_telemetry.cpp:230)
+2026-12-21 18:41:34.530 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:499)
+2026-12-21 18:41:34.530 | info     |             UMD | Closing devices in cluster (cluster.cpp:1115)
+2026-12-21 18:41:34.565 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1124)
+2026-12-21 18:41:34.565 | info     |             UMD | Cluster destructor started. (cluster.cpp:553)
+2026-12-21 18:41:34.565 | info     |             UMD | Cluster destructor completed. (cluster.cpp:556)

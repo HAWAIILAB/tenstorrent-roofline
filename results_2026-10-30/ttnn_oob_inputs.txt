@@ -1,0 +1,191 @@
+2026-10-30 23:21:33.286 | DEBUG    | ttnn:<module>:79 - Initial ttnn.CONFIG:
+Config{cache_path=/csghome/sc323/.cache/ttnn,model_cache_path=/csghome/sc323/.cache/ttnn/models,tmp_dir=/tmp/ttnn,enable_model_cache=false,enable_fast_runtime_mode=true,throw_exception_on_fallback=false,enable_logging=false,enable_graph_report=false,enable_graph_python_stack_traces=false,enable_detailed_buffer_report=false,enable_detailed_tensor_report=false,enable_comparison_mode=false,comparison_mode_should_raise_exception=false,comparison_mode_pcc=0.9999,root_report_path=generated/ttnn/reports,report_name=std::nullopt,std::nullopt}
+2026-10-30 23:21:33.784 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-10-30 23:21:33.784 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-10-30 23:21:33.784 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.785 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-10-30 23:21:33.785 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-10-30 23:21:33.786 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.786 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.787 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.809 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-10-30 23:21:33.816 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:225)
+2026-10-30 23:21:33.816 | info     |             UMD | Cluster constructor started. (cluster.cpp:320)
+2026-10-30 23:21:33.816 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-10-30 23:21:33.816 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-10-30 23:21:33.817 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.817 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-10-30 23:21:33.817 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-10-30 23:21:33.818 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.819 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.820 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:33.841 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-10-30 23:21:34.757 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1, 2, 3}/[0, 1, 2, 3] and remote chip ids {4, 5, 6, 7} (cluster.cpp:164)
+2026-10-30 23:21:34.757 | info     |             UMD | IOMMU: enabled (cluster.cpp:138)
+2026-10-30 23:21:34.757 | info     |             UMD | KMD version: 2.7.0 (cluster.cpp:141)
+2026-10-30 23:21:34.757 | info     |             UMD | Cluster constructor completed. (cluster.cpp:412)
+2026-10-30 23:21:34.763 | info     |             UMD | Starting devices in cluster (cluster.cpp:1102)
+2026-10-30 23:21:34.779 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1110)
+2026-10-30 23:21:34.800 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:352)
+2026-10-30 23:21:34.800 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:414)
+2026-10-30 23:21:34.800 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-10-30 23:21:34.800 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-10-30 23:21:34.800 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:34.801 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-10-30 23:21:34.801 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-10-30 23:21:34.802 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:34.803 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:34.804 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-10-30 23:21:34.819 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-10-30 23:21:34.872 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.874 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.876 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.878 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.881 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.883 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.886 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.889 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-10-30 23:21:34.993 | warning  |           Metal | Opening subset of mmio devices slows down UMD read/write to remote chips. If opening more devices, consider using CreateDevices API. (device_manager.cpp:261)
+2026-10-30 23:21:35.096 | info     |           Metal | ShmResourceTracker: removed orphaned shm '/tt_device_10226962870_memory' (shm_resource_tracker.cpp:282)
+2026-10-30 23:21:35.698 | info     |           Metal | [Real-time profiler] Device 0 sync complete: 100 samples, frequency=0.985495 GHz, device_time_at_sync=1014750144026 cycles (realtime_profiler_manager.cpp:1110)
+Opening device 0 …
+Compute grid: 8 × 7  (56 cores)
+
+============================================================
+Out of Box sweep: zeros_10
+============================================================
+  BF16  m=  448 k=  512 n=  512     0.034 ms     6.96 TFLOPS    6.2%
+  BF16  m=  448 k= 1024 n= 1024     0.106 ms     8.90 TFLOPS    7.9%
+  BF16  m=  448 k= 1024 n= 2048     0.135 ms    13.90 TFLOPS   12.4%
+  BF16  m=  896 k= 1024 n= 1024     0.067 ms    28.15 TFLOPS   25.1%
+  BF16  m=  896 k= 1024 n= 2048     0.111 ms    33.91 TFLOPS   30.3%
+  BF16  m=  896 k= 2048 n= 2048     0.158 ms    47.71 TFLOPS   42.6%
+  BF16  m= 1792 k= 2048 n= 2048     0.286 ms    52.48 TFLOPS   46.9%
+  BF16  m= 1792 k= 2048 n= 3072     0.428 ms    52.69 TFLOPS   47.0%
+  BF16  m= 1792 k= 3072 n= 3072     0.550 ms    61.54 TFLOPS   54.9%
+  BF16  m= 2688 k= 3072 n= 3072     0.843 ms    60.21 TFLOPS   53.8%
+  BF16  m= 2688 k= 3072 n= 4096     1.070 ms    63.20 TFLOPS   56.4%
+  BF16  m= 2688 k= 4096 n= 4096     1.361 ms    66.27 TFLOPS   59.2%
+  BF16  m= 3584 k= 4096 n= 4096     1.814 ms    66.30 TFLOPS   59.2%
+  BF8   m=  448 k=  512 n=  512     0.034 ms     6.84 TFLOPS    3.1%
+  BF8   m=  448 k= 1024 n= 1024     0.067 ms    13.98 TFLOPS    6.2%
+  BF8   m=  448 k= 1024 n= 2048     0.083 ms    22.59 TFLOPS   10.1%
+  BF8   m=  896 k= 1024 n= 1024     0.042 ms    44.23 TFLOPS   19.7%
+  BF8   m=  896 k= 1024 n= 2048     0.067 ms    56.29 TFLOPS   25.1%
+  BF8   m=  896 k= 2048 n= 2048     0.090 ms    83.05 TFLOPS   37.1%
+  BF8   m= 1792 k= 2048 n= 2048     0.153 ms    98.46 TFLOPS   44.0%
+  BF8   m= 1792 k= 2048 n= 3072     0.225 ms   100.31 TFLOPS   44.8%
+  BF8   m= 1792 k= 3072 n= 3072     0.287 ms   117.99 TFLOPS   52.7%
+  BF8   m= 2688 k= 3072 n= 3072     0.414 ms   122.50 TFLOPS   54.7%
+  BF8   m= 2688 k= 3072 n= 4096     0.533 ms   126.92 TFLOPS   56.7%
+  BF8   m= 2688 k= 4096 n= 4096     0.677 ms   133.15 TFLOPS   59.4%
+  BF8   m= 3584 k= 4096 n= 4096     0.867 ms   138.70 TFLOPS   61.9%
+  BF4   m=  448 k=  512 n=  512     0.028 ms     8.31 TFLOPS    3.7%
+  BF4   m=  448 k= 1024 n= 1024     0.053 ms    17.73 TFLOPS    7.9%
+  BF4   m=  448 k= 1024 n= 2048     0.060 ms    31.15 TFLOPS   13.9%
+  BF4   m=  896 k= 1024 n= 1024     0.031 ms    61.00 TFLOPS   27.2%
+  BF4   m=  896 k= 1024 n= 2048     0.047 ms    80.38 TFLOPS   35.9%
+  BF4   m=  896 k= 2048 n= 2048     0.066 ms   114.22 TFLOPS   51.0%
+  BF4   m= 1792 k= 2048 n= 2048     0.115 ms   131.23 TFLOPS   58.6%
+  BF4   m= 1792 k= 2048 n= 3072     0.170 ms   133.01 TFLOPS   59.4%
+  BF4   m= 1792 k= 3072 n= 3072     0.225 ms   150.46 TFLOPS   67.2%
+  BF4   m= 2688 k= 3072 n= 3072     0.325 ms   155.97 TFLOPS   69.6%
+  BF4   m= 2688 k= 3072 n= 4096     0.417 ms   162.37 TFLOPS   72.5%
+  BF4   m= 2688 k= 4096 n= 4096     0.520 ms   173.53 TFLOPS   77.5%
+  BF4   m= 3584 k= 4096 n= 4096     0.685 ms   175.46 TFLOPS   78.3%
+
+============================================================
+Out of Box sweep: zeros_100
+============================================================
+  BF16  m=  448 k=  512 n=  512     0.025 ms     9.43 TFLOPS    8.4%
+  BF16  m=  448 k= 1024 n= 1024     0.101 ms     9.26 TFLOPS    8.3%
+  BF16  m=  448 k= 1024 n= 2048     0.131 ms    14.37 TFLOPS   12.8%
+  BF16  m=  896 k= 1024 n= 1024     0.062 ms    30.35 TFLOPS   27.1%
+  BF16  m=  896 k= 1024 n= 2048     0.106 ms    35.60 TFLOPS   31.8%
+  BF16  m=  896 k= 2048 n= 2048     0.152 ms    49.59 TFLOPS   44.3%
+  BF16  m= 1792 k= 2048 n= 2048     0.281 ms    53.42 TFLOPS   47.7%
+  BF16  m= 1792 k= 2048 n= 3072     0.421 ms    53.59 TFLOPS   47.8%
+  BF16  m= 1792 k= 3072 n= 3072     0.542 ms    62.37 TFLOPS   55.7%
+  BF16  m= 2688 k= 3072 n= 3072     0.836 ms    60.65 TFLOPS   54.2%
+  BF16  m= 2688 k= 3072 n= 4096     1.063 ms    63.62 TFLOPS   56.8%
+  BF16  m= 2688 k= 4096 n= 4096     1.354 ms    66.61 TFLOPS   59.5%
+  BF16  m= 3584 k= 4096 n= 4096     1.805 ms    66.61 TFLOPS   59.5%
+  BF8   m=  448 k=  512 n=  512     0.024 ms     9.73 TFLOPS    4.3%
+  BF8   m=  448 k= 1024 n= 1024     0.062 ms    15.11 TFLOPS    6.7%
+  BF8   m=  448 k= 1024 n= 2048     0.078 ms    24.06 TFLOPS   10.7%
+  BF8   m=  896 k= 1024 n= 1024     0.037 ms    50.86 TFLOPS   22.7%
+  BF8   m=  896 k= 1024 n= 2048     0.061 ms    61.82 TFLOPS   27.6%
+  BF8   m=  896 k= 2048 n= 2048     0.085 ms    88.12 TFLOPS   39.3%
+  BF8   m= 1792 k= 2048 n= 2048     0.148 ms   101.79 TFLOPS   45.4%
+  BF8   m= 1792 k= 2048 n= 3072     0.220 ms   102.64 TFLOPS   45.8%
+  BF8   m= 1792 k= 3072 n= 3072     0.281 ms   120.29 TFLOPS   53.7%
+  BF8   m= 2688 k= 3072 n= 3072     0.409 ms   123.94 TFLOPS   55.3%
+  BF8   m= 2688 k= 3072 n= 4096     0.528 ms   128.10 TFLOPS   57.2%
+  BF8   m= 2688 k= 4096 n= 4096     0.673 ms   134.10 TFLOPS   59.9%
+  BF8   m= 3584 k= 4096 n= 4096     0.861 ms   139.75 TFLOPS   62.4%
+  BF4   m=  448 k=  512 n=  512     0.024 ms     9.77 TFLOPS    4.4%
+  BF4   m=  448 k= 1024 n= 1024     0.049 ms    19.34 TFLOPS    8.6%
+  BF4   m=  448 k= 1024 n= 2048     0.056 ms    33.74 TFLOPS   15.1%
+  BF4   m=  896 k= 1024 n= 1024     0.026 ms    72.92 TFLOPS   32.6%
+  BF4   m=  896 k= 1024 n= 2048     0.041 ms    91.33 TFLOPS   40.8%
+  BF4   m=  896 k= 2048 n= 2048     0.061 ms   123.45 TFLOPS   55.1%
+  BF4   m= 1792 k= 2048 n= 2048     0.110 ms   137.27 TFLOPS   61.3%
+  BF4   m= 1792 k= 2048 n= 3072     0.166 ms   136.13 TFLOPS   60.8%
+  BF4   m= 1792 k= 3072 n= 3072     0.221 ms   152.92 TFLOPS   68.3%
+  BF4   m= 2688 k= 3072 n= 3072     0.320 ms   158.50 TFLOPS   70.8%
+  BF4   m= 2688 k= 3072 n= 4096     0.412 ms   164.22 TFLOPS   73.3%
+  BF4   m= 2688 k= 4096 n= 4096     0.516 ms   174.90 TFLOPS   78.1%
+  BF4   m= 3584 k= 4096 n= 4096     0.681 ms   176.62 TFLOPS   78.8%
+
+============================================================
+Out of Box sweep: ones_rand_100
+============================================================
+  BF16  m=  448 k=  512 n=  512     0.025 ms     9.48 TFLOPS    8.5%
+  BF16  m=  448 k= 1024 n= 1024     0.101 ms     9.26 TFLOPS    8.3%
+  BF16  m=  448 k= 1024 n= 2048     0.131 ms    14.38 TFLOPS   12.8%
+  BF16  m=  896 k= 1024 n= 1024     0.062 ms    30.35 TFLOPS   27.1%
+  BF16  m=  896 k= 1024 n= 2048     0.106 ms    35.59 TFLOPS   31.8%
+  BF16  m=  896 k= 2048 n= 2048     0.152 ms    49.54 TFLOPS   44.2%
+  BF16  m= 1792 k= 2048 n= 2048     0.282 ms    53.23 TFLOPS   47.5%
+  BF16  m= 1792 k= 2048 n= 3072     0.424 ms    53.16 TFLOPS   47.5%
+  BF16  m= 1792 k= 3072 n= 3072     0.552 ms    61.31 TFLOPS   54.7%
+  BF16  m= 2688 k= 3072 n= 3072     0.846 ms    59.98 TFLOPS   53.6%
+  BF16  m= 2688 k= 3072 n= 4096     1.081 ms    62.57 TFLOPS   55.9%
+  BF16  m= 2688 k= 4096 n= 4096     1.386 ms    65.07 TFLOPS   58.1%
+  BF16  m= 3584 k= 4096 n= 4096     1.831 ms    65.69 TFLOPS   58.7%
+  BF8   m=  448 k=  512 n=  512     0.024 ms     9.64 TFLOPS    4.3%
+  BF8   m=  448 k= 1024 n= 1024     0.062 ms    15.12 TFLOPS    6.8%
+  BF8   m=  448 k= 1024 n= 2048     0.078 ms    24.04 TFLOPS   10.7%
+  BF8   m=  896 k= 1024 n= 1024     0.037 ms    50.79 TFLOPS   22.7%
+  BF8   m=  896 k= 1024 n= 2048     0.061 ms    61.77 TFLOPS   27.6%
+  BF8   m=  896 k= 2048 n= 2048     0.085 ms    88.18 TFLOPS   39.4%
+  BF8   m= 1792 k= 2048 n= 2048     0.148 ms   101.84 TFLOPS   45.5%
+  BF8   m= 1792 k= 2048 n= 3072     0.221 ms   102.00 TFLOPS   45.5%
+  BF8   m= 1792 k= 3072 n= 3072     0.284 ms   119.02 TFLOPS   53.1%
+  BF8   m= 2688 k= 3072 n= 3072     0.417 ms   121.59 TFLOPS   54.3%
+  BF8   m= 2688 k= 3072 n= 4096     0.545 ms   124.20 TFLOPS   55.4%
+  BF8   m= 2688 k= 4096 n= 4096     0.695 ms   129.86 TFLOPS   58.0%
+  BF8   m= 3584 k= 4096 n= 4096     0.885 ms   135.87 TFLOPS   60.7%
+  BF4   m=  448 k=  512 n=  512     0.026 ms     9.18 TFLOPS    4.1%
+  BF4   m=  448 k= 1024 n= 1024     0.049 ms    19.32 TFLOPS    8.6%
+  BF4   m=  448 k= 1024 n= 2048     0.056 ms    33.81 TFLOPS   15.1%
+  BF4   m=  896 k= 1024 n= 1024     0.025 ms    74.72 TFLOPS   33.4%
+  BF4   m=  896 k= 1024 n= 2048     0.041 ms    91.52 TFLOPS   40.9%
+  BF4   m=  896 k= 2048 n= 2048     0.061 ms   123.22 TFLOPS   55.0%
+  BF4   m= 1792 k= 2048 n= 2048     0.109 ms   137.32 TFLOPS   61.3%
+  BF4   m= 1792 k= 2048 n= 3072     0.165 ms   136.71 TFLOPS   61.0%
+  BF4   m= 1792 k= 3072 n= 3072     0.223 ms   151.92 TFLOPS   67.8%
+  BF4   m= 2688 k= 3072 n= 3072     0.328 ms   154.49 TFLOPS   69.0%
+  BF4   m= 2688 k= 3072 n= 4096     0.418 ms   161.78 TFLOPS   72.2%
+  BF4   m= 2688 k= 4096 n= 4096     0.532 ms   169.55 TFLOPS   75.7%
+  BF4   m= 3584 k= 4096 n= 4096     0.698 ms   172.25 TFLOPS   76.9%
+
+Results written to /csghome/sc323/tt-analysis/results_2026-10-30/ttnn_oob_inputs.csv
+Done.
+2026-10-30 23:22:50.432 | info     |    BuildKernels | JIT cache stats: 311/465 hits (66.9%) [311 cached, 86 build-once dedup, 0 merged artifacts, 0 merged genfiles] (build_cache_telemetry.cpp:207)
+2026-10-30 23:22:50.432 | info     |    BuildKernels | JIT telemetry: 3 registered TelemetryTokens (build_cache_telemetry.cpp:230)
+2026-10-30 23:22:50.466 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:499)
+2026-10-30 23:22:50.466 | info     |             UMD | Closing devices in cluster (cluster.cpp:1115)
+2026-10-30 23:22:50.500 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1124)
+2026-10-30 23:22:50.500 | info     |             UMD | Cluster destructor started. (cluster.cpp:553)
+2026-10-30 23:22:50.500 | info     |             UMD | Cluster destructor completed. (cluster.cpp:556)

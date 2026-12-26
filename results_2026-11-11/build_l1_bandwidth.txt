@@ -1,0 +1,2 @@
+[1/2] Building CXX object CMakeFiles/l1_bandwidth.dir/benchmarks/l1_bandwidth/l1_bandwidth.cpp.o
+[2/2] Linking CXX executable l1_bandwidth

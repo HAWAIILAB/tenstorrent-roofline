@@ -8,7 +8,6 @@ __pycache__/
 # Other folders
 
 results/
-results_*/
 paper/*
 !paper/figures/
 *.local.md

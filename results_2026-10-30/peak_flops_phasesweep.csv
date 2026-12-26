@@ -1,0 +1,4 @@
+config,do_matmul,do_pack,tflops,time_per_iter_ms
+LoFi_8T_both,1,1,54.496,344.805
+LoFi_8T_matmul_only,1,0,55.4528,338.855
+LoFi_8T_pack_only,0,1,584.503,32.1478

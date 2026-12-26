@@ -1,0 +1,4 @@
+config,data_format,math_fidelity,Mt,Kt,Nt,tflops,theoretical_peak_tflops,efficiency_pct,time_per_iter_ms,arithmetic_intensity
+BF4,BF4,LoFi,16,16,8,123.747,224,55.244,607.385,6.06815e+06
+BF8,BF8,HiFi2,16,16,8,58.9336,112,52.6193,1275.37,3.21255e+06
+BF16,BF16,HiFi4,16,16,8,32.2708,56,57.6264,2329.1,1.70667e+06

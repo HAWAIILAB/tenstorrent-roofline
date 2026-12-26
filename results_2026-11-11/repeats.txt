@@ -1,0 +1,51 @@
+Repeats: 10, output: /csghome/sc323/tt-analysis/results_2026-11-11/repeats
+=== Repeat 1/10 ===
+  peak_bandwidth rep 1: exit 0, frequency=0.985497
+  peak_flops rep 1: exit 0, frequency=0.985494
+  l1_bandwidth rep 1: exit 0, frequency=0.985494
+  ttnn_ops rep 1: exit 0, frequency=0.985493
+=== Repeat 2/10 ===
+  peak_bandwidth rep 2: exit 0, frequency=0.985495
+  peak_flops rep 2: exit 0, frequency=0.985494
+  l1_bandwidth rep 2: exit 0, frequency=0.985494
+  ttnn_ops rep 2: exit 0, frequency=0.985495
+=== Repeat 3/10 ===
+  peak_bandwidth rep 3: exit 0, frequency=0.985494
+  peak_flops rep 3: exit 0, frequency=0.985495
+  l1_bandwidth rep 3: exit 0, frequency=0.985495
+  ttnn_ops rep 3: exit 0, frequency=0.985494
+=== Repeat 4/10 ===
+  peak_bandwidth rep 4: exit 0, frequency=0.985493
+  peak_flops rep 4: exit 0, frequency=0.985495
+  l1_bandwidth rep 4: exit 0, frequency=0.985495
+  ttnn_ops rep 4: exit 0, frequency=0.985495
+=== Repeat 5/10 ===
+  peak_bandwidth rep 5: exit 0, frequency=0.985493
+  peak_flops rep 5: exit 0, frequency=0.985496
+  l1_bandwidth rep 5: exit 0, frequency=0.985489
+  ttnn_ops rep 5: exit 0, frequency=0.985494
+=== Repeat 6/10 ===
+  peak_bandwidth rep 6: exit 0, frequency=0.985495
+  peak_flops rep 6: exit 0, frequency=0.985495
+  l1_bandwidth rep 6: exit 0, frequency=0.985494
+  ttnn_ops rep 6: exit 0, frequency=0.985495
+=== Repeat 7/10 ===
+  peak_bandwidth rep 7: exit 0, frequency=0.985495
+  peak_flops rep 7: exit 0, frequency=0.985490
+  l1_bandwidth rep 7: exit 0, frequency=0.985495
+  ttnn_ops rep 7: exit 0, frequency=0.985494
+=== Repeat 8/10 ===
+  peak_bandwidth rep 8: exit 0, frequency=0.985495
+  peak_flops rep 8: exit 0, frequency=0.985495
+  l1_bandwidth rep 8: exit 0, frequency=0.985494
+  ttnn_ops rep 8: exit 0, frequency=0.985494
+=== Repeat 9/10 ===
+  peak_bandwidth rep 9: exit 0, frequency=0.985496
+  peak_flops rep 9: exit 0, frequency=0.985495
+  l1_bandwidth rep 9: exit 0, frequency=0.985495
+  ttnn_ops rep 9: exit 0, frequency=0.985493
+=== Repeat 10/10 ===
+  peak_bandwidth rep 10: exit 0, frequency=0.985495
+  peak_flops rep 10: exit 0, frequency=0.985494
+  l1_bandwidth rep 10: exit 0, frequency=0.985494
+  ttnn_ops rep 10: exit 0, frequency=0.985494

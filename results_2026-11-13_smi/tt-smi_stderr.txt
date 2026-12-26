@@ -1,0 +1,4760 @@
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581138.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581139.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581140.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581141.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581142.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581144.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581145.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581146.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581147.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581148.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581149.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581150.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581151.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581152.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581153.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581154.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581155.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581156.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581157.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581158.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581160.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581161.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581162.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581163.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581164.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581165.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581166.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581167.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581168.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581169.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581170.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581171.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581172.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581174.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581175.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581176.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581177.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581178.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581179.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581180.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581181.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581182.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581183.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581184.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581185.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581186.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581187.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581188.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581189.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581190.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581192.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581193.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581194.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581195.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581196.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581197.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581198.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581199.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581200.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581201.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581202.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581203.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581204.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581205.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581206.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581207.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581208.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581210.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581211.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581212.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581213.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581214.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581215.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581216.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581217.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581218.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581219.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581220.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581221.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581222.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581224.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581227.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581228.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581229.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581230.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581231.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581232.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581233.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581234.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581235.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581236.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581237.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581238.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581239.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581240.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581241.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581242.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581243.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581245.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581246.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581247.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581248.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581249.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581250.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581251.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581252.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581253.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581254.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581255.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581256.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581257.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581258.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581259.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581260.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581262.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581263.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581264.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581265.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581266.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581267.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581268.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581269.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581270.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581271.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581272.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581273.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581274.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581275.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581276.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581277.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581279.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581280.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581281.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581282.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581283.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581285.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581287.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581288.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581289.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581290.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581291.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581292.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581293.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581294.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581295.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581297.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581298.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581299.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581300.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581301.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581302.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581303.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581304.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581305.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581306.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581307.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581308.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581309.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581310.83 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581311.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581312.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581314.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581315.07 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581316.13 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581317.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581318.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581319.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581320.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581321.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581322.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581323.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581324.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581325.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581326.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581327.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581328.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581329.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581330.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581332.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581333.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581334.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581335.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581336.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581337.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581338.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581339.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581340.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581341.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581342.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581343.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581344.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581346.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581349.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581350.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581351.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581352.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581353.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581354.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581355.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581356.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581357.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581358.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581359.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581360.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581361.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581362.83 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581363.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581364.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581366.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581367.07 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581368.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581369.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581370.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581371.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581372.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581373.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581374.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581375.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581376.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581377.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581378.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581379.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581380.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581381.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581382.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581384.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581385.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581386.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581387.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581388.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581389.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581390.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581391.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581392.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581393.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581394.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581395.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581396.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581397.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581398.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581399.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581401.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581402.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581403.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581404.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581405.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581407.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581409.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581410.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581411.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581412.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581413.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581414.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581415.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581416.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581418.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581419.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581420.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581421.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581422.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581423.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581424.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581425.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581426.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581427.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581428.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581429.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581430.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581431.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581432.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581433.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581434.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581436.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581437.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581438.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581439.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581440.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581441.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581442.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581443.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581444.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581445.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581446.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581447.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581448.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581449.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581450.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581451.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581453.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581454.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581455.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581456.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581457.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581458.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581459.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581460.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581461.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581462.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581463.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581464.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581465.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581466.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581468.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581471.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581472.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581473.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581474.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581475.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581476.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581477.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581478.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581479.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581480.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581481.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581482.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581483.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581484.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581485.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581487.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581488.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581489.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581490.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581491.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581492.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581493.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581494.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581495.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581496.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581497.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581498.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581499.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581500.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581501.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581503.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581504.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581505.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581506.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581507.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581508.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581509.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581510.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581511.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581512.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581513.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581514.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581515.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581516.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581517.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581518.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581519.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581521.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581522.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581523.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581524.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581525.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581526.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581527.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581529.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581531.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581532.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581533.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581534.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581535.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581536.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581537.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581538.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581539.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581540.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581541.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581542.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581543.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581544.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581545.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581546.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581548.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581549.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581550.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581551.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581552.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581553.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581554.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581555.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581556.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581557.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581558.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581559.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581560.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581561.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581562.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581563.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581564.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581566.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581567.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581568.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581569.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581570.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581571.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581572.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581573.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581574.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581575.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581576.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581577.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581578.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581579.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581580.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581581.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581583.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581584.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581585.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581586.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581587.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581588.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581591.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581592.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581593.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581594.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581595.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581596.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581597.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581598.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581600.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581601.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581602.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581603.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581604.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581605.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581606.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581607.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581608.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581609.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581610.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581611.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581612.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581613.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581614.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581615.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581616.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581618.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581619.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581620.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581621.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581622.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581623.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581624.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581625.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581626.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581627.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581628.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581629.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581630.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581631.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581632.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581633.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581635.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581636.07 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581637.13 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581638.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581639.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581640.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581641.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581642.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581643.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581644.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581645.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581646.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581647.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581648.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581649.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581652.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581653.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581654.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581655.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581656.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581657.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581658.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581659.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581660.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581661.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581662.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581663.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581664.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581665.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581667.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581668.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581669.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581670.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581671.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581672.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581673.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581674.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581675.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581676.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581677.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581678.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581679.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581680.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581681.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581682.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581684.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581685.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581686.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581687.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581688.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581689.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581690.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581691.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581692.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581693.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581694.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581695.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581696.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581697.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581698.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581699.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581700.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581702.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581703.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581704.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581705.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581706.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581707.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581708.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581709.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581710.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581713.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581714.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581715.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581716.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581717.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581718.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581719.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581720.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581721.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581722.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581723.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581724.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581725.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581726.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581727.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581728.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581730.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581731.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581732.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581733.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581734.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581735.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581736.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581737.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581738.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581739.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581740.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581741.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581742.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581743.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581744.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581745.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581747.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581748.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581749.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581750.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581751.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581752.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581753.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581754.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581755.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581756.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581757.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581758.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581759.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581760.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581761.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581762.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581763.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581765.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581766.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581767.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581768.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581769.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581770.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581771.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581773.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581775.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581776.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581777.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581778.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581779.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581780.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581781.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581782.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581783.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581784.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581785.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581786.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581787.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581788.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581789.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581790.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581791.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581793.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581794.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581795.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581796.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581797.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581798.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581799.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581800.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581801.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581802.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581803.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581804.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581805.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581806.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581808.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581809.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581810.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581811.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581812.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581813.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581814.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581815.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581816.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581817.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581818.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581819.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581820.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581821.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581822.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581823.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581825.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581826.07 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581827.13 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581828.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581829.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581830.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581831.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581835.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581836.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581837.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581838.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581839.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581840.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581842.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581843.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581844.13 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581845.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581846.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581847.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581848.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581849.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581850.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581851.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581852.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581853.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581854.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581855.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581856.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581857.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581858.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581860.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581861.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581862.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581863.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581864.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581865.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581866.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581867.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581868.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581869.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581870.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581871.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581872.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581873.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581874.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581875.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581877.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581878.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581879.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581880.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581881.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581882.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581883.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581884.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581885.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581886.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581887.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581888.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581889.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581890.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581891.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581892.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581895.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581896.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581897.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581898.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581899.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581900.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581901.83 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581902.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581903.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581905.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581906.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581907.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581908.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581909.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581910.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581911.38 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581912.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581913.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581914.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581915.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581916.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581917.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581918.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581919.87 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581920.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581921.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581923.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581924.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581925.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581926.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581927.30 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581928.36 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581929.42 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581930.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581931.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581932.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581933.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581934.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581935.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581936.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581937.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581938.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581940.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581941.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581942.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581943.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581944.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581945.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581946.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581947.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581948.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581949.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581950.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581951.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581952.76 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581953.82 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581956.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581957.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581958.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581959.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581960.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581961.70 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581962.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581963.83 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581964.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581965.95 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581967.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581968.07 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581969.13 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581970.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581971.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581972.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581973.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581974.44 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581975.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581976.56 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581977.62 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581978.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581979.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581980.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581981.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581982.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581983.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581985.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581986.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581987.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581988.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581989.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581990.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581991.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581992.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581993.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581994.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581995.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581996.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581997.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581998.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794581999.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582000.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582002.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582003.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582004.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582005.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582006.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582007.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582008.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582009.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582010.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582011.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582012.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582013.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582014.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582018.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582020.03 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582021.09 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582022.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582023.21 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582024.27 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582025.33 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582026.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582027.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582028.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582029.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582030.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582031.68 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582032.74 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582033.80 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582034.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582035.92 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582036.98 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582038.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582039.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582040.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582041.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582042.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582043.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582044.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582045.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582046.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582047.59 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582048.65 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582049.71 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582050.77 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582051.83 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582052.89 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582053.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582054.99 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582056.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582057.11 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582058.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582059.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582060.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582061.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582062.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582063.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582064.54 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582065.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582066.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582067.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582068.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582069.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582070.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582071.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582073.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582074.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582075.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582076.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582078.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582079.51 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582080.57 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582081.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582082.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582083.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582084.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582085.85 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582086.91 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582087.97 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582089.04 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582090.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582091.16 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582092.22 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582093.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582094.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582095.40 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582096.46 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582097.52 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582098.58 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582099.64 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582100.69 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582101.75 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582102.81 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582103.88 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582104.94 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582106.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582107.06 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582108.12 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582109.18 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582110.25 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582111.31 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582112.37 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582113.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582114.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582115.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582116.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582117.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582118.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582119.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582120.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582121.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582122.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582124.02 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582125.08 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582126.14 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582127.20 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582128.26 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582129.32 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582130.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582131.43 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582132.49 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582133.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582134.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582135.67 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582136.73 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582137.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582141.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582142.48 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582143.63 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582144.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582145.79 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582146.86 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582147.93 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582149.00 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582150.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582151.17 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582152.23 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582153.29 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582154.35 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582155.41 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582156.47 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582157.53 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582158.60 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582159.66 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582160.72 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582161.78 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582162.84 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582163.90 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582164.96 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582166.01 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582167.05 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582168.10 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582169.15 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582170.19 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582171.24 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582172.28 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582173.34 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582174.39 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582175.45 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582176.50 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582177.55 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582178.61 no snapshot
+Traceback (most recent call last):
+  File "/csghome/sc323/.local/bin/tt-smi", line 5, in <module>
+    from tt_smi import main
+ModuleNotFoundError: No module named 'tt_smi'
+1794582179.66 no snapshot

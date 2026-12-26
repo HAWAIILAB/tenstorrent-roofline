@@ -1,0 +1,2 @@
+[1/2] Building CXX object CMakeFiles/peak_bandwidth.dir/benchmarks/peak_bandwidth/peak_bandwidth.cpp.o
+[2/2] Linking CXX executable peak_bandwidth

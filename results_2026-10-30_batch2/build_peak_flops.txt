@@ -1,0 +1,2 @@
+[1/2] Building CXX object CMakeFiles/peak_flops.dir/benchmarks/peak_flops/peak_flops.cpp.o
+[2/2] Linking CXX executable peak_flops

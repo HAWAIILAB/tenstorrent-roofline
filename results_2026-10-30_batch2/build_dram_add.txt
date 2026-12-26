@@ -1,0 +1,2 @@
+[1/2] Building CXX object CMakeFiles/dram_add.dir/benchmarks/dram_add/dram_add.cpp.o
+[2/2] Linking CXX executable dram_add

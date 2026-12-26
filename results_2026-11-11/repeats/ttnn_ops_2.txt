@@ -1,0 +1,128 @@
+2026-11-11 13:22:59.552 | DEBUG    | ttnn:<module>:79 - Initial ttnn.CONFIG:
+Config{cache_path=/csghome/sc323/.cache/ttnn,model_cache_path=/csghome/sc323/.cache/ttnn/models,tmp_dir=/tmp/ttnn,enable_model_cache=false,enable_fast_runtime_mode=true,throw_exception_on_fallback=false,enable_logging=false,enable_graph_report=false,enable_graph_python_stack_traces=false,enable_detailed_buffer_report=false,enable_detailed_tensor_report=false,enable_comparison_mode=false,comparison_mode_should_raise_exception=false,comparison_mode_pcc=0.9999,root_report_path=generated/ttnn/reports,report_name=std::nullopt,std::nullopt}
+2026-11-11 13:23:00.039 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-11-11 13:23:00.041 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-11-11 13:23:00.041 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.042 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-11-11 13:23:00.042 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-11-11 13:23:00.042 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.043 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.043 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.065 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-11-11 13:23:00.072 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:225)
+2026-11-11 13:23:00.072 | info     |             UMD | Cluster constructor started. (cluster.cpp:320)
+2026-11-11 13:23:00.072 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-11-11 13:23:00.072 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-11-11 13:23:00.072 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.073 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-11-11 13:23:00.073 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-11-11 13:23:00.073 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.074 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.075 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:00.096 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-11-11 13:23:01.013 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1, 2, 3}/[0, 1, 2, 3] and remote chip ids {4, 5, 6, 7} (cluster.cpp:164)
+2026-11-11 13:23:01.013 | info     |             UMD | IOMMU: enabled (cluster.cpp:138)
+2026-11-11 13:23:01.013 | info     |             UMD | KMD version: 2.7.0 (cluster.cpp:141)
+2026-11-11 13:23:01.013 | info     |             UMD | Cluster constructor completed. (cluster.cpp:412)
+2026-11-11 13:23:01.018 | info     |             UMD | Starting devices in cluster (cluster.cpp:1102)
+2026-11-11 13:23:01.035 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1110)
+2026-11-11 13:23:01.056 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:352)
+2026-11-11 13:23:01.056 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:414)
+2026-11-11 13:23:01.057 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:75)
+2026-11-11 13:23:01.057 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:92)
+2026-11-11 13:23:01.057 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:01.058 | info     |             UMD | Established firmware bundle version: 19.6.0 (topology_discovery.cpp:544)
+2026-11-11 13:23:01.058 | info     |             UMD | Firmware bundle version 19.6.0 on the system is newer than the latest fully tested version 19.5.0 for wormhole_b0 architecture. Newest features may not be supported. (topology_discovery.cpp:576)
+2026-11-11 13:23:01.058 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:01.059 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:01.060 | warning  |             UMD | Low power mode is disabled while UMD holds open file descriptors. The device will return to low power mode once all file descriptors are closed. (topology_discovery.cpp:143)
+2026-11-11 13:23:01.076 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:96)
+2026-11-11 13:23:01.117 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.121 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.124 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.127 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.130 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.134 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.137 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.140 | info     |    BuildKernels | Using pre-compiled firmware from: /csghome/sc323/tt-metal/tt_metal/pre-compiled/13305983461596944031/ (build_env_manager.cpp:320)
+2026-11-11 13:23:01.241 | warning  |           Metal | Opening subset of mmio devices slows down UMD read/write to remote chips. If opening more devices, consider using CreateDevices API. (device_manager.cpp:261)
+2026-11-11 13:23:01.320 | info     |           Metal | ShmResourceTracker: removed orphaned shm '/tt_device_10226962870_memory' (shm_resource_tracker.cpp:282)
+2026-11-11 13:23:01.914 | info     |           Metal | [Real-time profiler] Device 0 sync complete: 100 samples, frequency=0.985495 GHz, device_time_at_sync=200338749327145 cycles (realtime_profiler_manager.cpp:1110)
+Opening device 0 …
+Compute grid: 8 × 7  (56 cores)
+
+============================================================
+MATMUL (BF16, full-grid)
+============================================================
+  matmul_64                  0.03 ms    0.02 TFLOPS      0.8 GB/s  AI=21 F/B
+  matmul_128                 0.03 ms    0.15 TFLOPS      3.5 GB/s  AI=43 F/B
+  matmul_256                 0.03 ms    1.22 TFLOPS     14.3 GB/s  AI=85 F/B
+  matmul_512                 0.03 ms    8.49 TFLOPS     49.8 GB/s  AI=171 F/B
+  matmul_1024                0.09 ms   24.36 TFLOPS     71.4 GB/s  AI=341 F/B
+  matmul_2048                0.38 ms   44.76 TFLOPS     65.6 GB/s  AI=683 F/B
+  matmul_4096                2.29 ms   60.09 TFLOPS     44.0 GB/s  AI=1365 F/B
+  matmul_4096x1024           0.92 ms   37.43 TFLOPS     54.8 GB/s  AI=683 F/B
+
+============================================================
+ELTWISE ADD (BF16)
+============================================================
+  add_8192x8192              1.92 ms   34.90 GFLOPS    209.4 GB/s  AI=0.1667 F/B
+
+============================================================
+ELTWISE EXP (BF16)
+============================================================
+  exp_8192x8192              1.33 ms   50.47 GFLOPS    201.9 GB/s  AI=0.2500 F/B
+
+============================================================
+MATMUL — Out of Box sweep (Tenstorrent GEMM_FLOPS-style)
+============================================================
+  BF16  m=  448 k=  512 n=  512      0.03 ms     8.26 TFLOPS    7.4%
+  BF16  m=  448 k= 1024 n= 1024      0.11 ms     8.82 TFLOPS    7.9%
+  BF16  m=  448 k= 1024 n= 2048      0.14 ms    13.91 TFLOPS   12.4%
+  BF16  m=  896 k= 1024 n= 1024      0.07 ms    28.47 TFLOPS   25.4%
+  BF16  m=  896 k= 1024 n= 2048      0.11 ms    33.93 TFLOPS   30.3%
+  BF16  m=  896 k= 2048 n= 2048      0.16 ms    48.05 TFLOPS   42.9%
+  BF16  m= 1792 k= 2048 n= 2048      0.29 ms    52.35 TFLOPS   46.7%
+  BF16  m= 1792 k= 2048 n= 3072      0.43 ms    53.03 TFLOPS   47.3%
+  BF16  m= 1792 k= 3072 n= 3072      0.55 ms    61.73 TFLOPS   55.1%
+  BF16  m= 2688 k= 3072 n= 3072      0.84 ms    60.17 TFLOPS   53.7%
+  BF16  m= 2688 k= 3072 n= 4096      1.07 ms    63.18 TFLOPS   56.4%
+  BF16  m= 2688 k= 4096 n= 4096      1.36 ms    66.44 TFLOPS   59.3%
+  BF16  m= 3584 k= 4096 n= 4096      1.81 ms    66.30 TFLOPS   59.2%
+  BF8   m=  448 k=  512 n=  512      0.03 ms     7.71 TFLOPS    3.4%
+  BF8   m=  448 k= 1024 n= 1024      0.07 ms    14.10 TFLOPS    6.3%
+  BF8   m=  448 k= 1024 n= 2048      0.08 ms    22.73 TFLOPS   10.1%
+  BF8   m=  896 k= 1024 n= 1024      0.04 ms    44.55 TFLOPS   19.9%
+  BF8   m=  896 k= 1024 n= 2048      0.07 ms    57.06 TFLOPS   25.5%
+  BF8   m=  896 k= 2048 n= 2048      0.09 ms    82.88 TFLOPS   37.0%
+  BF8   m= 1792 k= 2048 n= 2048      0.15 ms    98.50 TFLOPS   44.0%
+  BF8   m= 1792 k= 2048 n= 3072      0.22 ms   100.29 TFLOPS   44.8%
+  BF8   m= 1792 k= 3072 n= 3072      0.29 ms   118.34 TFLOPS   52.8%
+  BF8   m= 2688 k= 3072 n= 3072      0.41 ms   122.49 TFLOPS   54.7%
+  BF8   m= 2688 k= 3072 n= 4096      0.53 ms   126.85 TFLOPS   56.6%
+  BF8   m= 2688 k= 4096 n= 4096      0.68 ms   132.91 TFLOPS   59.3%
+  BF8   m= 3584 k= 4096 n= 4096      0.87 ms   138.77 TFLOPS   62.0%
+  BF4   m=  448 k=  512 n=  512      0.03 ms     7.52 TFLOPS    3.4%
+  BF4   m=  448 k= 1024 n= 1024      0.05 ms    17.74 TFLOPS    7.9%
+  BF4   m=  448 k= 1024 n= 2048      0.06 ms    31.32 TFLOPS   14.0%
+  BF4   m=  896 k= 1024 n= 1024      0.03 ms    60.26 TFLOPS   26.9%
+  BF4   m=  896 k= 1024 n= 2048      0.05 ms    80.90 TFLOPS   36.1%
+  BF4   m=  896 k= 2048 n= 2048      0.07 ms   114.21 TFLOPS   51.0%
+  BF4   m= 1792 k= 2048 n= 2048      0.11 ms   131.20 TFLOPS   58.6%
+  BF4   m= 1792 k= 2048 n= 3072      0.17 ms   132.81 TFLOPS   59.3%
+  BF4   m= 1792 k= 3072 n= 3072      0.23 ms   150.01 TFLOPS   67.0%
+  BF4   m= 2688 k= 3072 n= 3072      0.33 ms   155.54 TFLOPS   69.4%
+  BF4   m= 2688 k= 3072 n= 4096      0.42 ms   162.48 TFLOPS   72.5%
+  BF4   m= 2688 k= 4096 n= 4096      0.52 ms   173.07 TFLOPS   77.3%
+  BF4   m= 3584 k= 4096 n= 4096      0.69 ms   175.34 TFLOPS   78.3%
+
+Results written to /csghome/sc323/tt-analysis/results_2026-11-11/repeats/ttnn_ops_2.csv
+Out of Box matmul sweep written to /csghome/sc323/tt-analysis/results_2026-11-11/repeats/ttnn_oob_matmul_2.csv
+Done.
+2026-11-11 13:23:08.118 | info     |    BuildKernels | JIT cache stats: 391/391 hits (100.0%) [391 cached, 30 build-once dedup, 0 merged artifacts, 0 merged genfiles] (build_cache_telemetry.cpp:207)
+2026-11-11 13:23:08.118 | info     |    BuildKernels | JIT telemetry: 3 registered TelemetryTokens (build_cache_telemetry.cpp:230)
+2026-11-11 13:23:08.141 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:499)
+2026-11-11 13:23:08.141 | info     |             UMD | Closing devices in cluster (cluster.cpp:1115)
+2026-11-11 13:23:08.172 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1124)
+2026-11-11 13:23:08.172 | info     |             UMD | Cluster destructor started. (cluster.cpp:553)
+2026-11-11 13:23:08.172 | info     |             UMD | Cluster destructor completed. (cluster.cpp:556)

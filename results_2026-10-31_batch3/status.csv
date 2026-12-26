@@ -1,0 +1,9 @@
+step,exit_status
+build_dram_add,0
+build_peak_flops,0
+dram_add_1,0
+dram_add_2,0
+dram_add_3,0
+dram_add_4,0
+dram_add_5,0
+ttnn_ops,0

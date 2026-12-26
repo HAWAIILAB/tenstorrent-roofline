@@ -1,0 +1,3 @@
+variant,cores_used,tensor_mib,bytes_per_iter,bw_gbs,efficiency_pct,time_per_iter_us
+copy_128MiB,56,128,2.68435e+08,103.436,35.9154,2595.18
+add_128MiB,56,128,4.02653e+08,91.8417,31.8895,4384.21
