@@ -129,12 +129,40 @@ for ax, fid in zip(axes, CYCLES):
             ai, np.minimum(meas_slope, t), color=color, lw=lw, label=f"{fmt} ({t:.1f})"
         )
 
-    # BF16 HiFi4 peak at its sustained clock: best block shape (4x2), median AICLK
-    # over the 10 runs of results_2026-11-14_random10 (range 700-705 MHz)
     if fid == "HiFi4":
-        t = peak * SUSTAINED_MHZ / 1000
-        ax.plot(ai, np.minimum(theo_slope, t), color=STYLE["BF16"][0], lw=0.9, ls=":",
-                label=f"BF16 peak at {SUSTAINED_MHZ} MHz ({t:.1f})")
+        color = STYLE["BF16"][0]
+        lines = [
+            (peak, "--", "#666666", f"nominal peak {peak:.1f}", 1),
+            (
+                peak * SUSTAINED_MHZ / 1000,
+                ":",
+                color,
+                f"peak at {SUSTAINED_MHZ} MHz {peak * SUSTAINED_MHZ / 1000:.1f}",
+                1,
+            ),
+            (
+                best[("BF16", fid)],
+                "-",
+                color,
+                f"measured {best[('BF16', fid)]:.1f}",
+                -1,
+            ),
+        ]
+        ins = ax.inset_axes([0.04, 0.62, 0.41, 0.3])
+        for y, ls, c, text, dy in lines:
+            ins.axhline(y, ls=ls, color=c, lw=1.2)
+            ins.text(
+                0.05,
+                y + dy,
+                text,
+                fontsize=5,
+                va="bottom" if dy > 0 else "top",
+                transform=ins.get_yaxis_transform(),
+            )
+        ins.set_ylim(31, 64)
+        ins.set_xticks([])
+        ins.set_yticks([])
+        ins.set_title("BF16 at HiFi4 (TFLOPS)", fontsize=5, pad=2)
 
     # TTNN operators, matmuls run at LoFi
     for r in ttnn:
