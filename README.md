@@ -10,13 +10,14 @@ things through TTNN's own operators for comparison.
 
 ```
 tenstorrent-roofline/
-├── CMakeLists.txt       - builds 5 C++ benchmarks against a local tt-metal build
+├── CMakeLists.txt       - builds 6 C++ benchmarks against a local tt-metal build
 ├── run_benchmarks.sh    - builds and runs everything, writes results/ (+ optional device profiler data)
 ├── run_batch1.sh        - profiler-off rerun of everything + peak_flops_block, out-of-box inputs, repeats
 ├── run_batch2.sh        - dram_add + TTNN add/exp in the same session, matmul repeats
 ├── run_repeats.sh       - repeats of the headline benchmarks (called by run_batch1.sh)
 ├── run_smi.sh           - matmul while logging tt-smi telemetry
 ├── run_repeats_random.sh - random input matmul matrix 10 times with telemetry
+├── run_banks.sh         - DRAM copy with data in chosen banks
 ├── paper/figures/       - paper figures
 ├── benchmarks/          - benchmarks source
 ├── plots/               - plots
@@ -58,7 +59,7 @@ For the new runs (profiler off, results go to results_<date>/):
 ```
 srun -w csg-torrent -p torrent --gres=tt:n300s:4 --time=02:00:00 --pty bash -lc 'cd /csghome/sc323/tt-analysis && bash run_batch1.sh'
 ```
-run_batch2.sh works the same way. Without --time, Slurm rejects the job on this cluster. That limit probably applies to your original srun lines too.
+run_batch2.sh and run_banks.sh work the same.
 
 The telemetry runs poll `tt-smi -s` in the background and write `telemetry.csv`
 next to the benchmark output (results_<date>_smi/ and results_<date>_random10/):
