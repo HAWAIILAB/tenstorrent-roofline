@@ -21,7 +21,7 @@ tenstorrent-roofline/
 ├── paper/figures/       - paper figures
 ├── benchmarks/          - benchmarks source
 ├── plots/               - plots
-└── results/             - benchmark output (not in repo, generated when running)
+└── results_<date>*/     - results of runs
 ```
 
 ## Requirements
